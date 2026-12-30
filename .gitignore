@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+tools/
+*.spec
+cookies*.txt
+*.log
+.smoke/

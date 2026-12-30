@@ -1,0 +1,26 @@
+VideoDrop uses unmodified, separate third-party executables and shared Qt libraries.
+
+yt-dlp: https://github.com/yt-dlp/yt-dlp
+Release binary and bundled EJS components: see yt-dlp-LICENSE.txt.txt,
+yt-dlp-THIRD_PARTY_LICENSES.txt.txt and tools/manifest.json.
+
+Deno: https://github.com/denoland/deno (MIT; see Deno-LICENSE.txt).
+Version and download URL: tools/manifest.json.
+
+FFmpeg: https://ffmpeg.org/ and https://www.gyan.dev/ffmpeg/builds/
+This distribution uses the supplied Gyan 7.1 essentials GPLv3 build.
+Its exact source commit and complete build configuration are in FFmpeg-README.txt.txt.
+Corresponding FFmpeg source: https://github.com/FFmpeg/FFmpeg/tree/b08d7969c5
+Build scripts and dependency source references: https://github.com/GyanD/codexffmpeg
+License: FFmpeg-LICENSE.txt. Version and SHA-256: tools/manifest.json.
+
+Qt / PySide6 Essentials / Shiboken 6.12.0:
+https://code.qt.io/cgit/pyside/pyside-setup.git/ (tag v6.12.0)
+https://code.qt.io/cgit/qt/qtbase.git/ (tag v6.12.0)
+https://download.qt.io/archive/qt/6.12/
+LGPLv3/GPLv3 license texts from installed wheels accompany this build.
+Qt is dynamically linked; replaceable libraries are in _internal/PySide6.
+The VideoDrop source is included in source/ for review and rebuilding.
+
+Python: https://www.python.org/ (PSF license, included by PyInstaller).
+PyInstaller: https://github.com/pyinstaller/pyinstaller (GPLv2 with bootloader exception).
